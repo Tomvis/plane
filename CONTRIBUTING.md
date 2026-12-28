@@ -33,7 +33,7 @@ This helps us triage and manage issues more efficiently.
 
 ### Requirements
 
-- Docker Engine installed and running. `docker-compose-local.yml` runs the API, its workers and the backing services: Postgres 15, Valkey 7.2 (Redis-compatible), RabbitMQ 3.13 and S3-compatible object storage
+- Docker Engine installed and running. `docker-compose-local.yml` runs the API, its workers and the backing services: Postgres 15, Valkey 7.2 (Redis-compatible), RabbitMQ 4.4 and S3-compatible object storage
 - Node.js 22.22.0 or newer (pinned in `.node-version` and `.mise.toml`)
 - pnpm, activated through Corepack (`corepack enable pnpm`); the version is pinned in `package.json`
 - Python 3.12 and [uv](https://docs.astral.sh/uv/) (only needed to run the API outside Docker)
