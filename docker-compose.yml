@@ -137,6 +137,9 @@ services:
       RABBITMQ_DEFAULT_USER: ${RABBITMQ_USER}
       RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD}
       RABBITMQ_DEFAULT_VHOST: ${RABBITMQ_VHOST}
+    # RabbitMQ stores its data per node name (rabbit@<hostname>). Without a fixed
+    # hostname every recreated container starts empty and drops the queued jobs.
+    hostname: plane-mq
     volumes:
       - rabbitmq_data:/var/lib/rabbitmq
 

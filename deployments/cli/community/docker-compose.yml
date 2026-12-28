@@ -249,6 +249,9 @@ services:
         condition: any
     environment:
       <<: *mq-env
+    # RabbitMQ stores its data per node name (rabbit@<hostname>). Without a fixed
+    # hostname every recreated container starts empty and drops the queued jobs.
+    hostname: plane-mq
     volumes:
       - rabbitmq_data:/var/lib/rabbitmq
 
